@@ -39,12 +39,17 @@ ENV/
 htmlcov/
 coverage.xml
 .hypothesis/
+*.log
 
 # Environment and local configuration
 .env
 .env.*
 *.local
+*.secret
+secrets/
+.secrets/
 .DS_Store
+Thumbs.db
 .idea/
 .vscode/
 
@@ -56,10 +61,24 @@ highlight_ranker.json
 *.tmp.mp4
 *.tmp.wav
 *.tmp.mkv
+downloads/
+outputs/
+output/
+temp/
 
 # Downloaded and locally cached models
 .cache/
 /models/
+*.pt
+*.pth
+*.onnx
+*.bin
 
 # Accidental shell redirection files
 =*
+
+# Vendored dependencies and bundled binaries
+autoclipper/vendor/
+autoclipper/bin/
+ffmpeg
+ffmpeg.exe

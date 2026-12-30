@@ -1,5 +1,0 @@
-#!/bin/sh
-unset PYTHONHOME VIRTUAL_ENV CONDA_PREFIX
-PYTHONPATH="$(dirname "$0")/../vendor"
-export PYTHONPATH
-exec /usr/bin/python3 -m yt_dlp "$@"
