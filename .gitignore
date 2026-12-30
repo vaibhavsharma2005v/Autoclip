@@ -57,7 +57,7 @@ Thumbs.db
 clips/
 semantic-clips/
 *_clips/
-highlight_ranker.json
+
 *.tmp.mp4
 *.tmp.wav
 *.tmp.mkv

@@ -1,0 +1,14 @@
+{
+  "type": "logistic",
+  "weights": [
+    0.8,
+    0.8,
+    0.4
+  ],
+  "bias": -0.8,
+  "feature_order": [
+    "audio_rms_db",
+    "motion",
+    "scene_score"
+  ]
+}
